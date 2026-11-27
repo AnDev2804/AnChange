@@ -1,0 +1,72 @@
+# ====================================================================
+# Android Studio & IntelliJ IDEA (Complete Privacy & Security)
+# ====================================================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.vscode/
+
+# ====================================================================
+# Local Configuration & Personal Environment (CRITICAL SECURITY)
+# ====================================================================
+# Contains local machine paths, usernames, and Android SDK directories
+local.properties
+gradle-local.properties
+.env
+.env.*
+*.env
+
+# ====================================================================
+# Secrets, Keystores & Cryptographic Keys (CRITICAL SECURITY)
+# ====================================================================
+# Never commit signing keys, keystores, or credentials to version control
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.pk8
+signing.properties
+secrets.properties
+key.properties
+google-services.json
+
+# ====================================================================
+# Gradle & Build Outputs
+# ====================================================================
+.gradle/
+build/
+*/build/
+app/build/
+
+# Package outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# C/C++ native builds
+.externalNativeBuild/
+.cxx/
+
+# Profiler, dumps and memory traces
+captures/
+traces/
+*.hprof
+*.trace
+
+# ====================================================================
+# OS & System Generated Metadata
+# ====================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+*~
+*.swp
+*.bak
+*.tmp
